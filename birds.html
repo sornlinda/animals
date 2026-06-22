@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birds — Wildlife</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="birds">
+
+<!-- ============ TOP BAR ============ -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-text">
+        <h1>Wildlife</h1>
+        <span>A Field Journal</span>
+      </span>
+    </a>
+    <button class="menu-toggle" id="menuToggle">☰ Menu</button>
+    <nav class="topnav" id="topNav">
+      <a href="index.html" data-page="home">Home</a>
+      <a href="index.html#explore" data-page="explore" class="active">Explore</a>
+      <a href="index.html#about" data-page="about">About</a>
+      
+    </nav>
+  </div>
+</div>
+
+<div class="layout">
+
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="sidebar">
+    <div class="sidebar-title">Browse by Habitat</div>
+    <nav>
+      <a class="side-link" href="pets.html" data-target="pets"><span class="leaf"></span> Pets <span class="side-count"></span></a>
+      <a class="side-link" href="forest.html" data-target="forest"><span class="leaf"></span> Forest Animals <span class="side-count"></span></a>
+      <a class="side-link" href="ocean.html" data-target="ocean"><span class="leaf"></span> Ocean Animals <span class="side-count"></span></a>
+      <a class="side-link active" href="birds.html" data-target="birds"><span class="leaf"></span> Birds <span class="side-count"></span></a>
+      <a class="side-link" href="discoveries.html" data-target="discoveries"><span class="leaf"></span> Discoveries <span class="side-count"></span></a>
+      <a class="side-link" href="vanishing.html" data-target="vanishing"><span class="leaf"></span> Extinct & Vanishing <span class="side-count"></span></a>
+    </nav>
+    <div class="sidebar-note">
+       Tap <b>Read More</b> on any card to open its full field profile — habitat, diet, behavior, and conservation notes.
+    </div>
+  </aside>
+
+  <!-- ============ MAIN CONTENT ============ -->
+  <main>
+    <div class="breadcrumb"><a href="index.html">Home</a> / Birds</div>
+    <section class="page-header" style="background-image:url('image/Birds/Bald Eagle.jpg');">
+      <div class="page-header-content">
+        <div class="eyebrow">Life on the wing</div>
+        <h2> Birds</h2>
+        <p>From silent night hunters to dazzling tropical fliers, birds have conquered the sky in more shapes and colors than almost any other animal group.</p>
+      </div>
+    </section>
+
+    <section class="section" id="birds">
+      <div class="grid" id="grid-birds"></div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <b>Wildlife</b> — A Field Journal of Earth's Animals · Built for curious minds 
+</footer>
+
+<!-- ============ MODAL ============ -->
+<div class="overlay" id="overlay">
+  <div class="modal">
+    <button class="modal-close" id="modalClose">✕</button>
+    <div class="modal-hero">
+      <img id="modalImg" src="" alt="">
+      <div class="modal-hero-text">
+        <div class="eyebrow" id="modalTag"></div>
+        <h2 id="modalName"></h2>
+        <div class="card-latin" id="modalLatin"></div>
+      </div>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

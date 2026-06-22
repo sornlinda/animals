@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Creature Planet</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-text">
+        <h1>Creature Planet</h1>
+        <span>A Field Journal</span>
+      </span>
+    </a>
+    <button class="menu-toggle" id="menuToggle">☰ Menu</button>
+    <nav class="topnav" id="topNav">
+      <a href="index.html" data-page="home" class="active">Home</a>
+      <a href="index.html#explore" data-page="explore">Explore</a>
+      <a href="index.html#about" data-page="about">About</a>
+    </nav>
+  </div>
+</div>
+
+<div class="layout">
+
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="sidebar">
+    <div class="sidebar-title">Browse by Habitat</div>
+    <nav>
+      <a class="side-link" href="pets.html" data-target="pets"><span class="leaf"></span> Pets <span class="side-count"></span></a>
+      <a class="side-link" href="forest.html" data-target="forest"><span class="leaf"></span> Forest Animals <span class="side-count"></span></a>
+      <a class="side-link" href="ocean.html" data-target="ocean"><span class="leaf"></span> Ocean Animals <span class="side-count"></span></a>
+      <a class="side-link" href="birds.html" data-target="birds"><span class="leaf"></span> Birds <span class="side-count"></span></a>
+      <a class="side-link" href="discoveries.html" data-target="discoveries"><span class="leaf"></span> Discoveries <span class="side-count"></span></a>
+      <a class="side-link" href="vanishing.html" data-target="vanishing"><span class="leaf"></span> Extinct & Vanishing <span class="side-count"></span></a>
+    </nav>
+  </aside>
+
+  <main>
+    <section class="hero" id="home" url('https://www.bearbiology.org/wp-content/uploads/2024/11/AdobeStock_883337738-780x1024.jpeg');>
+      <div class="hero-content">
+        <div class="eyebrow">Welcome to the journal</div>
+        <h2>Every creature has a story worth tracking.</h2>
+        <p>From the dog asleep on your couch to the dinosaurs that vanished millions of years ago — explore animals of the home, the forest, the ocean, the sky, and the edges of extinction.</p>
+      </div>
+    </section>
+
+    <section class="section" id="explore">
+      <div class="section-head">
+        <h2>Explore by Category</h2>
+      </div>
+      <p class="section-sub">Each category lives on its own page — tap a card below or use the sidebar anytime.</p>
+      <div class="cat-grid">
+        <a class="cat-card" href="pets.html">
+          <div class="cat-card-icon"></div>
+          <div class="cat-card-body">
+            <h3>Pets</h3>
+            <p>The animals that share our homes and daily lives — loyal, curious, and full of personality.</p>
+            <span class="cat-card-count">--></span>
+          </div>
+        </a>
+        <a class="cat-card" href="forest.html">
+          <div class="cat-card-icon"></div>
+          <div class="cat-card-body">
+            <h3>Forest Animals</h3>
+            <p>Deep in the canopy and undergrowth, these animals have adapted to a world of bark, leaves, and shifting light.</p>
+            <span class="cat-card-count"> --></span>
+          </div>
+        </a>
+        <a class="cat-card" href="ocean.html">
+          <div class="cat-card-icon"></div>
+          <div class="cat-card-body">
+            <h3>Ocean Animals</h3>
+            <p>From coral reefs to open ocean, water-dwelling animals reveal some of the planet's strangest and most graceful adaptations.</p>
+            <span class="cat-card-count"> --></span>
+          </div>
+        </a>
+        <a class="cat-card" href="birds.html">
+          <div class="cat-card-icon"></div>
+          <div class="cat-card-body">
+            <h3>Birds</h3>
+            <p>From silent night hunters to dazzling tropical fliers, birds have conquered the sky in more shapes and colors than almost any other animal group.</p>
+            <span class="cat-card-count"> --></span>
+          </div>
+        </a>
+        <a class="cat-card" href="discoveries.html">
+          <div class="cat-card-icon"></div>
+          <div class="cat-card-body">
+            <h3>Discoveries</h3>
+            <p>Rare, newly classified, or freshly rediscovered species that remind us how much of the wild world is still being understood.</p>
+            <span class="cat-card-count"> --></span>
+          </div>
+        </a>
+        <a class="cat-card" href="vanishing.html">
+          <div class="cat-card-icon"></div>
+          <div class="cat-card-body">
+            <h3>Extinct & Vanishing</h3>
+            <p>Some animals left the Earth millions of years ago and live on only as fossils. Others are still here today — but barely, with only a handful of individuals left alive anywhere on the planet.</p>
+            <span class="cat-card-count"> --></span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section-head">
+        <h2>About This Journal</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>What is Wildlife?</h3>
+          <p>Wildlife is a simple field guide built for anyone curious about animals — whether you're a student, a parent, or just someone who likes falling down an animal-facts rabbit hole at midnight. Each profile is written to be easy to read at a glance, with a "Read More" option for the full picture.</p>
+          <div class="pillars">
+            <div class="pillar"><b>Accurate</b><span>Facts grounded in real biology and conservation data.</span></div>
+            <div class="pillar"><b>Visual</b><span>Every animal shown with a real photograph.</span></div>
+            <div class="pillar"><b>Calm</b><span>Designed to feel relaxing, not cluttered or noisy.</span></div>
+            <div class="pillar"><b>Curious</b><span>Built to spark questions, not just answer them.</span></div>
+          </div>
+        </div>
+        <div class="about-card">
+          <h3>How to use it</h3>
+          <p>Use the left sidebar (or the menu on mobile) to jump straight to a category page. Each card gives you a quick snapshot — tap <b>Read More</b> to open the full profile with diet, habitat, behavior, and fun facts.</p>
+          <p style="margin-top:14px;">New animals and categories are added over time, so check back if you're hunting for a specific species.</p>
+        </div>
+      </div>
+      <div class="sidebar-note">
+       Tap <b>Read More</b> on any card to open its full field profile — habitat, diet, behavior, and conservation notes.
+    </div>
+    </section>
+
+  </main>
+</div>
+
+<footer>
+  <b>Wildlife</b> — A Field Journal of Earth's Animals · Built for curious minds 
+</footer>
+
+<!-- ============ MODAL ============ -->
+<div class="overlay" id="overlay">
+  <div class="modal">
+    <button class="modal-close" id="modalClose">✕</button>
+    <div class="modal-hero">
+      <img id="modalImg" src="" alt="">
+      <div class="modal-hero-text">
+        <div class="eyebrow" id="modalTag"></div>
+        <h2 id="modalName"></h2>
+        <div class="card-latin" id="modalLatin"></div>
+      </div>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
